@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Smoke Test Suite">
+    <listeners>
+        <listener class-name="ExtentReporter.Listeners"/>
+    </listeners>
+
+    <test name="Tests suite">
+        <classes>
+            <class name="TestCases.APITest.CreateMultipleCamerasUnderMultipleSites"/>
+            <class name="TestCases.APITest.DeleteMultipleCamerasWithIDs"/>
+            <class name="TestCases.APITest.DeleteMultipleSitesWithIDs"/>
+        </classes>
+    </test>
+</suite>
